@@ -1,0 +1,469 @@
+<!-- =========================
+File: index.html
+Archers Tek — Company Introduction (Bootstrap 5)
+========================= -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Archers Tek — Innovate. Build. Scale.</title>
+  <meta name="description" content="Archers Tek is a modern software company delivering web, mobile, and cloud solutions. Explore our story, services, and values." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root { --brand:#5a67ff; --dark:#0b1020; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    .navbar { transition: box-shadow .2s ease, background-color .2s ease; }
+    .navbar.scrolled { box-shadow: 0 10px 30px rgba(2,6,23,.12); background: rgba(255,255,255,.9)!important; backdrop-filter: blur(8px); }
+    .hero {
+      background: linear-gradient(180deg, rgba(11,16,32,.65), rgba(11,16,32,.85)), url('https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color: #fff; min-height: 80vh; display: grid; place-items: center;
+    }
+    .badge-soft { background: rgba(90,103,255,.12); color: var(--brand); border:1px solid rgba(90,103,255,.25); }
+    .feature-icon { width:56px; height:56px; display:grid; place-items:center; border-radius:14px; background: rgba(90,103,255,.12); }
+    .stat { font-weight:800; font-size: clamp(2rem, 5vw, 3rem); }
+    .rounded-2xl { border-radius: 1.25rem; }
+    .hover-rise { transition: transform .2s ease, box-shadow .2s ease; }
+    .hover-rise:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(2,6,23,.12); }
+    .gradient-card { background: linear-gradient(135deg, #ffffff 0%, #f7f9ff 100%); }
+    .section-pad { padding: 5rem 0; }
+    .footer-link { color:#94a3b8; text-decoration:none; }
+    .footer-link:hover { color:#1f2937; }
+    .floating-chat { position: fixed; right: 18px; bottom: 18px; z-index: 1040; }
+    .back-to-top { position: fixed; right: 18px; bottom: 88px; display:none; z-index:1030; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-bullseye me-2 text-primary"></i>Archers <span class="text-primary">Tek</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn-primary ms-lg-3" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Banner -->
+  <header class="hero text-center">
+    <div class="container py-5">
+      <span class="badge badge-soft rounded-pill mb-3 px-3 py-2">Innovate • Build • Scale</span>
+      <h1 class="display-4 fw-bold mb-3">We turn ambitious ideas into lovable products.</h1>
+      <p class="lead mb-4">Archers Tek is a product-first software studio crafting web, mobile, and cloud solutions for startups and enterprises.</p>
+      <div class="d-flex gap-2 justify-content-center">
+        <a href="#about" class="btn btn-light">Learn More</a>
+        <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Us -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <img class="img-fluid rounded-2xl shadow" alt="Team collaborating at Archers Tek" src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?q=80&w=1400&auto=format&fit=crop" />
+        </div>
+        <div class="col-lg-6">
+          <span class="badge bg-primary-subtle text-primary mb-3">About Us</span>
+          <h2 class="fw-bold mb-3">Precision engineering, human-centered design.</h2>
+          <p class="text-secondary">Founded by builders, Archers Tek blends rigorous engineering with elegant design to deliver reliable, scalable, and delightful digital products.</p>
+          <div class="row g-3 mt-3">
+            <div class="col-6">
+              <div class="p-3 gradient-card rounded-2xl hover-rise h-100">
+                <div class="feature-icon mb-2"><i class="bi bi-phone-flip"></i></div>
+                <h6 class="fw-bold mb-1">Mobile & Web</h6>
+                <p class="mb-0 small text-secondary">Flutter, React, and modern web stacks.
+                </p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="p-3 gradient-card rounded-2xl hover-rise h-100">
+                <div class="feature-icon mb-2"><i class="bi bi-cloud-arrow-up"></i></div>
+                <h6 class="fw-bold mb-1">Cloud & DevOps</h6>
+                <p class="mb-0 small text-secondary">CI/CD, containers, and cloud-native deployments.</p>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex gap-4 mt-4">
+            <div>
+              <div class="stat">95%</div>
+              <div class="text-secondary small">Client Satisfaction</div>
+            </div>
+            <div>
+              <div class="stat">40+</div>
+              <div class="text-secondary small">Projects Delivered</div>
+            </div>
+            <div>
+              <div class="stat">6</div>
+              <div class="text-secondary small">Countries Served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section-pad bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="badge bg-primary-subtle text-primary">What We Do</span>
+        <h2 class="fw-bold mt-2">Services tailored to your growth</h2>
+        <p class="text-secondary">From discovery to launch and beyond—our cross-functional team has you covered.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded-2xl hover-rise h-100">
+            <i class="bi bi-window-sidebar fs-3"></i>
+            <h5 class="mt-3">Product Design</h5>
+            <p class="text-secondary">User research, UI/UX, rapid prototyping, and design systems.</p>
+            <ul class="small text-secondary mb-0">
+              <li>Clickable prototypes</li>
+              <li>Design audits</li>
+              <li>Accessibility reviews</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded-2xl hover-rise h-100">
+            <i class="bi bi-code-slash fs-3"></i>
+            <h5 class="mt-3">Full‑Stack Development</h5>
+            <p class="text-secondary">Modern, maintainable codebases with performance in mind.</p>
+            <ul class="small text-secondary mb-0">
+              <li>React, Vue, Flutter</li>
+              <li>Node, Django, Laravel</li>
+              <li>REST & GraphQL APIs</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded-2xl hover-rise h-100">
+            <i class="bi bi-shield-lock fs-3"></i>
+            <h5 class="mt-3">Cloud & Security</h5>
+            <p class="text-secondary">Scalable infrastructure, monitoring, and best-practice security.</p>
+            <ul class="small text-secondary mb-0">
+              <li>Docker & Kubernetes</li>
+              <li>CDN & caching</li>
+              <li>Pen‑testing partners</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Case studies -->
+  <section id="work" class="section-pad">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-2">
+        <div>
+          <span class="badge bg-primary-subtle text-primary">Selected Work</span>
+          <h2 class="fw-bold mt-2">Outcomes we’re proud of</h2>
+        </div>
+        <a href="#" class="btn btn-outline-primary">View All</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card rounded-2xl hover-rise h-100">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="SaaS dashboard"/>
+            <div class="card-body">
+              <h5 class="card-title">SaaS Analytics</h5>
+              <p class="card-text text-secondary">Scaled to 100k MAU with sub‑second dashboards.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card rounded-2xl hover-rise h-100">
+            <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="E‑commerce app"/>
+            <div class="card-body">
+              <h5 class="card-title">Commerce Reimagined</h5>
+              <p class="card-text text-secondary">+38% conversion via performance and UX revamp.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card rounded-2xl hover-rise h-100">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Fintech app"/>
+            <div class="card-body">
+              <h5 class="card-title">Fintech Mobile</h5>
+              <p class="card-text text-secondary">Bank‑grade security with delightful onboarding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-pad bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="badge bg-primary-subtle text-primary">FAQ</span>
+        <h2 class="fw-bold mt-2">Answers to common questions</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="accordion" id="faqAcc">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q1">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+                  What industries do you specialize in?
+                </button>
+              </h2>
+              <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+                <div class="accordion-body text-secondary">Fintech, e‑commerce, SaaS, and education. We love a new challenge.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-controls="a2">
+                  How do projects typically start?
+                </button>
+              </h2>
+              <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                <div class="accordion-body text-secondary">We begin with discovery workshops, then propose a roadmap with milestones and pricing.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-controls="a3">
+                  Do you provide ongoing support?
+                </button>
+              </h2>
+              <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                <div class="accordion-body text-secondary">Yes—maintenance, monitoring, and growth experiments post‑launch.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 bg-white rounded-2xl h-100">
+            <h5 class="fw-bold">Why Archers Tek?</h5>
+            <ul class="text-secondary mb-0">
+              <li>Senior talent with startup speed</li>
+              <li>Opinionated tooling and best practices</li>
+              <li>Transparent communication</li>
+              <li>Outcome‑driven roadmaps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-5">
+    <div class="container text-center">
+      <div class="p-5 rounded-2xl gradient-card">
+        <h3 class="fw-bold">Have an idea worth aiming for?</h3>
+        <p class="text-secondary mb-4">We’ll help you hit product‑market fit faster.</p>
+        <a href="contact.html" class="btn btn-primary">Talk to Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-top py-4">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div class="small text-secondary">© <span id="year"></span> Archers Tek. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a class="footer-link" href="#"><i class="bi bi-linkedin"></i></a>
+        <a class="footer-link" href="#"><i class="bi bi-github"></i></a>
+        <a class="footer-link" href="#"><i class="bi bi-twitter-x"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating actions -->
+  <a class="btn btn-success rounded-pill shadow floating-chat" href="https://wa.me/00000000000" target="_blank" rel="noreferrer"><i class="bi bi-whatsapp"></i> Chat</a>
+  <button id="toTop" class="btn btn-dark rounded-pill back-to-top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Year & navbar shadow
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const nav = document.querySelector('.navbar');
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 12;
+      nav.classList.toggle('scrolled', scrolled);
+      toTop.style.display = scrolled ? 'inline-flex' : 'none';
+    });
+    toTop.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+  </script>
+</body>
+</html>
+
+
+<!-- =========================
+File: contact.html
+Archers Tek — Contact Us (Bootstrap 5) — No backend required
+========================= -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Archers Tek</title>
+  <meta name="description" content="Contact Archers Tek for project inquiries, partnerships, or general questions." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .rounded-2xl { border-radius: 1.25rem; }
+    .hover-rise { transition: transform .2s ease, box-shadow .2s ease; }
+    .hover-rise:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(2,6,23,.12); }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-bullseye me-2 text-primary"></i>Archers <span class="text-primary">Tek</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav2" aria-controls="nav2" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav2">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#work">Work</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 bg-light">
+    <div class="container">
+      <h1 class="fw-bold">Let’s talk</h1>
+      <p class="text-secondary mb-0">Tell us about your project—we’ll reply within 1–2 business days.</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="p-4 bg-white rounded-2xl border">
+            <form class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Your full name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="6" placeholder="How can we help?" required></textarea>
+                <div class="invalid-feedback">Please enter a message.</div>
+              </div>
+              <div class="d-flex align-items-center justify-content-between">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="updates">
+                  <label class="form-check-label small" for="updates">Send me occasional product updates</label>
+                </div>
+                <button class="btn btn-primary" type="submit">Send Message</button>
+              </div>
+            </form>
+            <div id="formAlert" class="alert alert-success mt-3 d-none" role="alert">
+              Thanks! Your message is ready to send. (Demo only—no backend.)
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 bg-light rounded-2xl h-100">
+            <h5 class="fw-bold">Contact Information</h5>
+            <p class="text-secondary mb-1"><i class="bi bi-geo-alt"></i> Colombo, Sri Lanka</p>
+            <p class="text-secondary mb-1"><i class="bi bi-envelope"></i> hello@archerstek.com</p>
+            <p class="text-secondary"><i class="bi bi-telephone"></i> +94 00 000 0000</p>
+            <hr>
+            <h6 class="fw-bold">Office Hours</h6>
+            <p class="text-secondary">Mon–Fri, 9:00–18:00 IST</p>
+            <div class="ratio ratio-16x9 rounded-2xl overflow-hidden hover-rise">
+              <iframe title="Map" src="https://maps.google.com/maps?q=Colombo%20Sri%20Lanka&t=&z=12&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="pb-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-4 bg-white border rounded-2xl h-100">
+            <i class="bi bi-lightning-charge"></i>
+            <h6 class="mt-2">Fast Response</h6>
+            <p class="text-secondary small mb-0">We reply to new inquiries within 48 hours.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white border rounded-2xl h-100">
+            <i class="bi bi-shield-check"></i>
+            <h6 class="mt-2">Confidential</h6>
+            <p class="text-secondary small mb-0">Your details are safe—no spam, no sharing.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white border rounded-2xl h-100">
+            <i class="bi bi-people"></i>
+            <h6 class="mt-2">Collaborative</h6>
+            <p class="text-secondary small mb-0">We work closely with your team from day one.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-top py-4">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <div class="small text-secondary">© <span id="year2"></span> Archers Tek.</div>
+      <div class="d-flex gap-3">
+        <a class="text-secondary" href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Bootstrap validation & demo success alert (no backend)
+    (() => {
+      'use strict';
+      const form = document.querySelector('.needs-validation');
+      const alertEl = document.getElementById('formAlert');
+      document.getElementById('year2').textContent = new Date().getFullYear();
+      form.addEventListener('submit', (event) => {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        } else {
+          event.preventDefault();
+          alertEl.classList.remove('d-none');
+          form.reset();
+          form.classList.remove('was-validated');
+        }
+        form.classList.add('was-validated');
+      }, false);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Inter', sans-serif; 
+}
+
+/* Navbar Brand */
+.navbar-brand {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    color: aqua !important; 
+}
+
+/* Navbar Links */
+.nav-link {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: white !important;
+    margin: 15px;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: green !important;
+}
+
+/* Hero Section */
+.hero {
+    height: 400px; /* Set Home height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #f8f9fa;
+    padding: 0; /* remove extra padding to keep 400px exact */
+}
+.hero h1 {
+    font-weight: 800;
+}
+
+/* Section Titles */
+.section-title {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.section-subtitle {
+    font-weight: 500;
+    color: #6c757d;
+    margin-bottom: 30px;
+}
+
+/* Service Cards */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Services Section */
+section.py-5:nth-of-type(1) {
+    height: 600px; /* Our Services */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Contact Section */
+section.py-5:nth-of-type(3) {
+    height: 600px; /* Contact Form Section */
+    display: flex;
+    align-items: center;
+}
+
+/* Ensure cards fill their container */
+.card {
+    height: 100%;
+}
